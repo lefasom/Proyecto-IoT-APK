@@ -23,7 +23,7 @@ export default function App() {
   const myId = "react-native-1"; // ID de este cliente
 
   useEffect(() => {
-    const socket = new WebSocket("ws://192.168.100.3:3000"); // cambia TU_IP_LOCAL por la IP de tu PC
+    const socket = new WebSocket("ws://proyecto-iot-backend-production.up.railway.app"); // cambia TU_IP_LOCAL por la IP de tu PC
     socketRef.current = socket;
 
     socket.onopen = () => {
